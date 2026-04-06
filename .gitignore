@@ -1,0 +1,23 @@
+# Virtual Environments
+.venv/
+venv/
+env/
+
+# Python Cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# File chẩn đoán tạm (không cần push lên Git)
+diag_*.png
+test_output.csv
+
+# CSV dữ liệu tracking — GIỮ LẠI để chia sẻ dữ liệu qua Git
+# (Bỏ comment dòng dưới nếu muốn loại bỏ)
+# hotel_prices_tracking.csv
